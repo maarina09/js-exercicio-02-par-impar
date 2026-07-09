@@ -1,0 +1,1 @@
+# js-exercicio-02-par-impar
